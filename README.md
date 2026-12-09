@@ -11,7 +11,7 @@ Traditional portamento is almost always locked to monophonic leads, forcing chor
 
 Designed specifically with ambient production, slow-moving chord progressions, and MuLab 10 workflows in mind, it pairs dual custom-WAV-capable oscillators with a flexible 3-filter serial/parallel routing matrix, deep envelope/LFO modulation, and an integrated `README` reference right in the plugin header.
 
----
+![Description](images/PolyGlide-DreamSynth_GUi-01.jpg)
 
 ## Architecture & Key Features
 
